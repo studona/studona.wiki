@@ -1,0 +1,1 @@
+An explanation and examples of the REST API are scheduled for the first realease candidate.

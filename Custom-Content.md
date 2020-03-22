@@ -1,0 +1,1 @@
+An explanation and examples of how to add custom content are provided for the first resale candidate.
